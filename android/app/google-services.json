@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444602140263",
+    "project_id": "smart-cart-5f108",
+    "storage_bucket": "smart-cart-5f108.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444602140263:android:3824eae57c5f092619f6c2",
+        "android_client_info": {
+          "package_name": "com.example.nova_cart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQK7ukWxq451F4bBiQaTfm_Kndko81cF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
